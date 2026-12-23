@@ -1,0 +1,23 @@
+{
+    "name": "zardsama/sequence",
+    "description": "Apache 가상 호스트와 PHP 다중 버전 관리 도구",
+    "type": "project",
+    "require": {
+        "php": ">=8.5",
+        "ext-json": "*",
+        "ext-pdo": "*",
+        "illuminate/database": "^13.48",
+        "ext-ctype": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "app\\": "src/controller"
+        }
+    },
+    "authors": [
+        {
+            "name": "zardsama",
+            "email": "zardsama@naver.com"
+        }
+    ]
+}

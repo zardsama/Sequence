@@ -1,0 +1,41 @@
+{
+    "project-name": "Sequence",
+    "database" : {
+        "driver": "mysql",
+        "host": "127.0.0.1",
+        "username": "",
+        "password": "",
+        "database": "sequence",
+        "charset": "utf8mb4",
+        "collation": "utf8mb4_general_ci",
+        "prefix": ""
+    },
+    "agent": {
+        "listen": "tcp://127.0.0.1:9701",
+        "token": "",
+        "socket_group": ""
+    },
+    "server": {
+        "apache_conf_dir": "C:/Servers/Apache/conf/sequence",
+        "apache_test": "C:/Servers/Apache/bin/httpd.exe -t",
+        "apache_reload": "C:/Servers/Apache/bin/httpd.exe -k restart -n Apache2.4",
+        "apache_user": "",
+        "access_log": "C:/Servers/Apache/logs/{name}-access.log",
+        "error_log": "C:/Servers/Apache/logs/{name}-error.log",
+        "web_root": "C:/Servers/app",
+        "min_uid": 1000,
+        "php_scan": ["C:/Servers/PHP*"],
+        "php_bin": "{path}/php.exe",
+        "php_cgi": "{path}/php-cgi.exe",
+        "profile_dir": "C:/Servers/app/Sequence/data/php",
+        "fpm_bin": "",
+        "fpm_pool_dir": "",
+        "fpm_socket": "",
+        "fpm_reload": "",
+        "acme_webroot": "C:/Servers/app/Sequence/data/acme",
+        "ssl_email": "",
+        "certbot": "",
+        "certbot_delete": "",
+        "cert_dir": ""
+    }
+}

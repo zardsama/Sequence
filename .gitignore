@@ -1,0 +1,5 @@
+/.idea/
+/data/*
+/vendor/
+.env
+/init/config.json

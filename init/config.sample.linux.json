@@ -1,0 +1,41 @@
+{
+    "project-name": "Sequence",
+    "database" : {
+        "driver": "mysql",
+        "host": "127.0.0.1",
+        "username": "",
+        "password": "",
+        "database": "sequence",
+        "charset": "utf8mb4",
+        "collation": "utf8mb4_general_ci",
+        "prefix": ""
+    },
+    "agent": {
+        "listen": "unix:///run/sequence/agent.sock",
+        "token": "",
+        "socket_group": "apache"
+    },
+    "server": {
+        "apache_conf_dir": "/etc/httpd/conf.d/sequence",
+        "apache_test": "/usr/sbin/httpd -t",
+        "apache_reload": "/usr/sbin/apachectl graceful",
+        "apache_user": "apache",
+        "access_log": "/var/log/httpd/{name}-access.log",
+        "error_log": "/var/log/httpd/{name}-error.log",
+        "web_root": "/home",
+        "min_uid": 1000,
+        "php_scan": ["/opt/remi/php*"],
+        "php_bin": "{path}/root/usr/bin/php",
+        "php_cgi": "",
+        "profile_dir": "",
+        "fpm_bin": "{path}/root/usr/sbin/php-fpm",
+        "fpm_pool_dir": "/etc/opt/remi/{name}/php-fpm.d",
+        "fpm_socket": "/var/opt/remi/{name}/run/php-fpm/{pool}.sock",
+        "fpm_reload": "systemctl reload-or-restart {name}-php-fpm",
+        "acme_webroot": "/var/www/acme",
+        "ssl_email": "",
+        "certbot": "certbot certonly --webroot -w {webroot} {domains} --cert-name {name} -n --agree-tos -m {email} --deploy-hook \"systemctl reload httpd\"",
+        "certbot_delete": "certbot delete --cert-name {name} -n",
+        "cert_dir": "/etc/letsencrypt/live/{name}"
+    }
+}
